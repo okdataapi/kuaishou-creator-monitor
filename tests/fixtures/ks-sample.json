@@ -1,0 +1,120 @@
+{
+ "user": {
+  "code": "ok",
+  "warnings": [],
+  "meta": {
+   "capability": "kuaishou.users.get",
+   "result_status": "complete",
+   "billing": {
+    "amount": "0.02",
+    "currency": "USD",
+    "balance_after": "1"
+   },
+   "unavailable": {},
+   "cached": false,
+   "replayed": false,
+   "fetched_at": "2026-11-25T01:53:01.105Z"
+  },
+  "data": {
+   "item": {
+    "id": "147812957",
+    "url": "https://www.kuaishou.com/profile/147812957",
+    "username": "xiaogang88888",
+    "name": "面点小刚美食（每天下午两点半直播）",
+    "bio": "姥姥姥爷就是老厨子，从小喜欢做吃的，和母亲学习美食，面点，小吃。如果你也喜欢美食那就来直播间吧！欢迎合作伙伴",
+    "avatar_url": "https://p22.a.yximgs.com/uhead/AB/2020/11/02/05/BMjAyMDExMDIwNTE0MjBfMTQ3ODEyOTU3XzFfaGQzMDlfODM1_b.jpg",
+    "verified": true,
+    "followers": 1500350,
+    "following": 2137,
+    "posts": 3962,
+    "likes": 7134461
+   }
+  }
+ },
+ "videos": {
+  "code": "ok",
+  "warnings": [],
+  "meta": {
+   "capability": "kuaishou.users.videos.list",
+   "result_status": "complete",
+   "billing": {
+    "amount": "0.02",
+    "currency": "USD",
+    "balance_after": "1"
+   },
+   "unavailable": {
+    "title": "platform",
+    "author.followers": "capability"
+   },
+   "cached": false,
+   "replayed": false,
+   "fetched_at": "2026-11-25T01:53:06.592Z"
+  },
+  "data": {
+   "items": [
+    {
+     "id": "3x4wqx7furmfbte",
+     "url": "https://www.kuaishou.com/short-video/3x4wqx7furmfbte",
+     "type": "video",
+     "text": "酵母4克，老面酵子10克，冷水500克，一起化开家面粉1000克一起和均匀发酵16小时以上即可制作",
+     "lang": "zh",
+     "published_at": "2026-11-24T10:23:13.647Z",
+     "author": {
+      "id": "147812957",
+      "username": "xiaogang88888",
+      "name": "面点小刚美食(每天下午两点半直播)",
+      "avatar_url": "https://p4.a.yximgs.com/uhead/AB/2020/11/02/05/BMjAyMDExMDIwNTE0MjBfMTQ3ODEyOTU3XzFfaGQzMDlfODM1_s.jpg",
+      "verified": true
+     },
+     "metrics": {
+      "views": 5303,
+      "likes": 119,
+      "comments": 30,
+      "shares": 14,
+      "favorites": 74,
+      "reposts": 0
+     },
+     "images": [
+      "https://zj66.a.kwimgs.com/upic/2026/11/24/18/BMjAyNjExMjQxODIyMDNfMTQ3ODEyOTU3XzIxNjg4NTA5ODMxOF8xXzM=_low_B8ecf3d71eefcc4c8aa2f288c1103e7bc.webp?tag=1-1795571584-p-0-5967be10b83044ab-3d4b358efb604372&clientCacheKey=3x4wqx7furmfbte_low.webp&di=b7e1ce32&bp=10461"
+     ],
+     "hashtags": null
+    },
+    {
+     "id": "3xs9dfdpb6szjha",
+     "url": "https://www.kuaishou.com/short-video/3xs9dfdpb6szjha",
+     "type": "video",
+     "text": "面粉沾满木盆，日子也跟着蓬松起来  #早餐培训",
+     "lang": "zh",
+     "published_at": "2026-11-23T08:30:51.225Z",
+     "author": {
+      "id": "147812957",
+      "username": "xiaogang88888",
+      "name": "面点小刚美食(每天下午两点半直播)",
+      "avatar_url": "https://p4.a.yximgs.com/uhead/AB/2020/11/02/05/BMjAyMDExMDIwNTE0MjBfMTQ3ODEyOTU3XzFfaGQzMDlfODM1_s.jpg",
+      "verified": true
+     },
+     "metrics": {
+      "views": 5609,
+      "likes": 85,
+      "comments": 22,
+      "shares": 36,
+      "favorites": 56,
+      "reposts": 0
+     },
+     "images": [
+      "https://zj66.a.kwimgs.com/upic/2026/11/23/16/BMjAyNjExMjMxNjMwMzRfMTQ3ODEyOTU3XzIxNjc2NDM4MjI3M18xXzM=_low_Bb18f49e58bff0c8b910bd88b3ca0fc8f.webp?tag=1-1795571584-p-0-5967be10b83044ab-3d4b358efb604372&clientCacheKey=3xs9dfdpb6szjha_low.webp&di=b7e1ce32&bp=10461"
+     ],
+     "hashtags": [
+      "早餐培训"
+     ]
+    }
+   ]
+  },
+  "page": {
+   "next_cursor": "c1.TLBo2FerbmtKas4yPldF5w",
+   "cursor_expires_at": "2026-11-26T01:53:06.593Z",
+   "has_more": true,
+   "returned": 20
+  }
+ }
+}

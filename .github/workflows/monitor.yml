@@ -1,0 +1,63 @@
+name: monitor
+
+# Takes one snapshot of your Kuaishou creators every morning and commits data/creators.csv and data/videos.csv back.
+# Set what to follow under Settings -> Secrets and variables -> Actions -> Variables:
+#   CREATORS     space-separated creator IDs or kuaishou.com/profile links, e.g. "147812957 957714520"
+#   VIDEOS       newest videos to record per creator, one call per 20 (default 20)
+#   REPORT_LANG  en or zh (default en)
+# Without CREATORS it follows 147812957 (面点小刚美食), 957714520 (薇姐美食), 122239211 (农村二妮美食) and 40300058 (快手美食).
+# The key goes in the repository secret OKDATA_API_KEY; without it the workflow skips quietly.
+
+on:
+  schedule:
+    - cron: "41 0 * * *"   # every day at 00:41 UTC, 08:41 in China
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: monitor
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Take a snapshot
+        env:
+          OKDATA_API_KEY: ${{ secrets.OKDATA_API_KEY }}
+          CREATORS: ${{ vars.CREATORS }}
+          VIDEOS: ${{ vars.VIDEOS || '20' }}
+          REPORT_LANG: ${{ vars.REPORT_LANG || 'en' }}
+        run: |
+          if [ -z "$OKDATA_API_KEY" ]; then
+            echo "::notice::Add an OKDATA_API_KEY repository secret to start following creators."
+            exit 0
+          fi
+          if [ -z "${CREATORS// }" ]; then CREATORS="147812957 957714520 122239211 40300058"; fi
+          args=()
+          for c in $CREATORS; do args+=(--creator "$c"); done
+          rc=0
+          python monitor.py "${args[@]}" --videos "$VIDEOS" --lang "$REPORT_LANG" --out data \
+            > "$RUNNER_TEMP/report.txt" || rc=$?
+          cat "$RUNNER_TEMP/report.txt"
+          { echo '```'; cat "$RUNNER_TEMP/report.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$rc" = 4 ]; then
+            echo "::warning::Some calls failed (see the log above); everything else was saved."
+            rc=0
+          fi
+          exit $rc
+      - name: Commit the CSV files
+        if: always()
+        run: |
+          ls data/*.csv > /dev/null 2>&1 || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/*.csv   # data/ is in .gitignore for local runs
+          git diff --cached --quiet && exit 0
+          git commit -m "data: Kuaishou snapshot $(date -u +%F)"
+          git pull --rebase
+          git push

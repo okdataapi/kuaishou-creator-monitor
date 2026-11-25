@@ -1,0 +1,28 @@
+Kuaishou creator monitor, run 2026-11-25 09:55 China time (first run)
+
+Creators (change since their previous snapshot):
+  creator                             ID         followers  change  videos  change  total likes
+  面点小刚美食（每天下午两点半直播）  147812957  1,500,350       -   3,962       -    7,134,461
+  薇姐美食                            957714520  1,231,929       -   6,203       -    4,471,932
+  快手美食                            40300058   1,228,387       -   1,063       -    5,390,076
+  农村二妮美食                        122239211  1,160,134       -   1,029       -    9,504,277
+
+Videos posted in the last 7 days: 15
+  农村二妮美食 · posted 2026-11-19 16:07 · 506,249 views · 4,521 likes · 766 comments · 1,041 favorites
+    这回屋快装修好了家人们你看怎么样，再有几天就能住了，让俺大大和妈妈暖和的过冬 #记录生活 #家乡美食
+    https://www.kuaishou.com/short-video/3x7hb7t6cej23s9
+  农村二妮美食 · posted 2026-11-20 16:04 · 418,370 views · 3,853 likes · 574 comments · 734 favorites
+    家人们你看好吧，这个红亮呀非得去乐乐妈妈家看看灯，去到又麻烦嫂子了 #记录真实生活
+    https://www.kuaishou.com/short-video/3xi6v62biaaq4x9
+  农村二妮美食 · posted 2026-11-21 16:16 · 368,827 views · 3,408 likes · 611 comments · 891 favorites
+    把燕麦片打碎做馒头真香，家人们没事你也做做尝尝，明早八点都来哈 #记录生活 #馒头
+    https://www.kuaishou.com/short-video/3xmwh562bam5rf2
+  农村二妮美食 · posted 2026-11-21 12:26 · 158,299 views · 1,132 likes · 216 comments · 246 favorites
+    家人们咱家燕麦片终于来喽，明天早上八点都来哈，俺熬燕麦糊豆你喝
+    https://www.kuaishou.com/short-video/3x4ngn2x3p39h8i
+  薇姐美食 · posted 2026-11-23 17:47 · 91,258 views · 781 likes · 28 comments · 899 favorites
+    #杂粮玉米大饼
+    https://www.kuaishou.com/short-video/3xn5ardd89a685i
+  ...and 10 more in videos.csv
+
+First snapshot saved. Run it again tomorrow to see new videos, the biggest movers and how followers changed.
