@@ -153,7 +153,7 @@ The same Kuaishou endpoints are also available through okdata's remote MCP serve
 ## 快速开始
 
 ```bash
-export OKDATA_API_KEY=okd_...  # 在 okdata.online 注册拿 Key，免费试用（$0.20 额度）
+export OKDATA_API_KEY=okd_...  # 在 okdata.online 注册拿 Key，新 key 自带 $0.20 试用额度
 python3 monitor.py --creator 147812957 --creator 957714520 --creator 122239211 --creator 40300058 --lang zh
 ```
 
@@ -192,7 +192,7 @@ python3 monitor.py --creator 147812957 --creator 957714520 --creator 122239211 -
 
 **价格**：每次调用 $0.02；每个创作者一次 profile 调用，再加上每页约 20 个作品一次 uploads 调用。4 个创作者各拿最新 20 个视频，8 次调用，$0.16。建议一天跑一次：几小时内重复的请求可能直接用缓存回答，`fetched_at` 写明数字是什么时候读的。
 
-**数据来源**：okdata API（[okdata.online/zh](https://okdata.online/zh/?src=gh-kuaishou-creator-monitor)，和快手官方无关）。API Key 放在 `OKDATA_API_KEY` 环境变量里。新 Key 免费试用（$0.20 额度）。
+**数据来源**：okdata API（[okdata.online/zh](https://okdata.online/zh/?src=gh-kuaishou-creator-monitor)，和快手官方无关）。API Key 放在 `OKDATA_API_KEY` 环境变量里。新 key 自带 $0.20 试用额度。
 
 **真实运行**：上面的报告从一次真实运行生成（8 次调用，$0.16）；存下的 CSV 在 [`examples/`](examples/)。
 
